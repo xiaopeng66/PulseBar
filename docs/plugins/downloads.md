@@ -7,9 +7,9 @@
 
 | 插件 | 版本 | 架构 | 下载 | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Magpie Taskbar | 1.4.13 | x64 | [MagpieTaskbar.dll](https://github.com/xiaopeng66/PulseBar/releases/download/plugins-v1.4.13/MagpieTaskbar.dll) | `11d307faa476951d2428555c25449dbc8c2a5bcff89ae8e518504ea5023ecc26` |
+| Magpie Taskbar | 1.4.14 | x64 | [MagpieTaskbar.dll](https://github.com/xiaopeng66/PulseBar/releases/download/plugins-v1.4.14/MagpieTaskbar.dll) | `55797d39a34f7bec45d735a3e6103e74bc4a64093923a8b9b9c22b303438be8c` |
 
-插件二进制随 GitHub Release 发布。`plugins_version.xml` 的 `download` 字段指向对应的发行资产。[插件发行版](https://github.com/xiaopeng66/PulseBar/releases/tag/plugins-v1.4.13)
+插件二进制随 GitHub Release 发布。`plugins_version.xml` 的 `download` 字段指向对应的发行资产。[插件发行版](https://github.com/xiaopeng66/PulseBar/releases/tag/plugins-v1.4.14)
 
 「官方」指由本项目维护并随本仓库发布的插件。在软件插件管理列表里新增的「来源」列会显示「官方」字样；该标记来自清单的 `official="true"`，需要先成功拉取过清单（启动时或手动刷新后）。第三方插件不显示该标记。
 
