@@ -48,7 +48,7 @@
 
         file_name="MagpieTaskbar.dll"
 
-        version="1.4.14"
+        version="1.4.15"
 
         display_name="Magpie Taskbar"
 
@@ -56,9 +56,9 @@
 
         description="Magpie 多账号额度面板，兼容 Sub2API 钱包的余额和累计消费读数"
 
-        download="https://github.com/xiaopeng66/PulseBar/releases/download/plugins-v1.4.14/MagpieTaskbar.dll"
+        download="https://github.com/xiaopeng66/PulseBar/releases/download/plugins-v1.4.15/MagpieTaskbar.dll"
 
-        sha256="1b1122629ce54b4364e326c39a225654522296f56cfc6eef33c3f11ad81e749e"
+        sha256="84410db32d3d99edae9e2f820e0d68593086b07dc328fc30d6962e00e318478f"
 
         arch="x64"
 
